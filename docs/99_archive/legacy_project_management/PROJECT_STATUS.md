@@ -47,10 +47,10 @@
 - Excel review interface／exporter
 - Human review guide PDF
 - Multi-reviewer package builder／merger
-- Vincent／Allison 250／250 deterministic assignment
+- Vincent／Reviewer B 250／250 deterministic assignment
 - Collaboration artifacts `.gitignore`
 - Phase 04C portable image link 與 dropdown compatibility 驗證
-- Phase 04D Vincent 250／250、Allison 250／250，共 500／500 人工審核
+- Phase 04D Vincent 250／250、Reviewer B 250／250，共 500／500 人工審核
 - 兩份完成版 canonical Workbook 凍結快照與 SHA256 manifest
 - Phase 04E Verified Freeze（`NEW_FREEZE_VERIFIED`）
 - Phase 04E Formal Merge Preflight（`FORMAL_MERGE_PREFLIGHT_PASS`）
@@ -87,16 +87,16 @@
 - `fullCalcOnLoad = True`
 - `forceFullCalc = True`
 - `calcOnSave = True`
-- TEMP Vincent／Allison Package build PASS
+- TEMP Vincent／Reviewer B Package build PASS
 - Excel COM 驗收 PASS
-- Allison 實際 Excel 工作流程完成
+- Reviewer B 實際 Excel 工作流程完成
 
 驗證結果：Targeted 6 passed；Merger regression 6 passed；Exporter regression 10 passed；Full 112 passed, 1 skipped。
 
 ### Human Review Completion and Freeze
 
 - Vincent：250／250 完成
-- Allison：250／250 完成
+- Reviewer B：250／250 完成
 - 合計：500／500 完成
 - 兩份完成版 canonical Workbook 均已建立凍結快照與 SHA256 manifest
 - 正式人工成果未被 Builder 修正流程覆蓋
@@ -108,7 +108,7 @@
 - Gate：`NEW_FREEZE_VERIFIED`、`FORMAL_MERGE_PREFLIGHT_PASS`、`FORMAL_MERGE_VERIFIED`
 - 合併列數：500 rows、500 unique review IDs
 - reviewed：500；pending：0；validation errors：0
-- Vincent／Allison overlap：0
+- Vincent／Reviewer B overlap：0
 - Frozen snapshot：`G:\Project\FleetVision_Backups\Phase04_Completed_Reviews\Frozen_500\20260711_235712`
 - Formal merge provenance：`G:\Project\FleetVision_Backups\Phase04_Completed_Reviews\Formal_Merge_500\20260712_001744`
 - Formal merged CSV：`outputs/manual_review/collaboration/pilot500_human_review_results_collaboration.csv`

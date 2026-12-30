@@ -47,7 +47,7 @@ Task 12 completed the maintenance-reset verification against the required GitHub
 ## Open Provenance Work
 
 - Tasks 8–10 established the current model, dataset, result, and public-claim registries; explicitly unresolved legacy identities remain unresolved rather than active/current.
-- The six classified unresolved old-root items are `00.成果發表/`, `FleetVision_YOLO_Labels_Package.zip`, `grouped_dataset/`, `04_5K/`, `04_5J/`, and `outputs/`; their exact IDs and bounded dispositions remain authoritative in [`DRIVE_MIGRATION_MANIFEST.md`](DRIVE_MIGRATION_MANIFEST.md).
+- The six classified unresolved old-root items are `00.成果發表/`, `FleetVision_YOLO_Labels_Package.zip`, `grouped_dataset/`, `04_5K/`, `04_5J/`, and `outputs/`; their exact IDs and bounded dispositions remain authoritative in the private Drive migration manifest.
 - Keep incomplete before/after comparison claims explicitly scoped as incomplete.
 
 ## Resume Point

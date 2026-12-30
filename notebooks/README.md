@@ -25,7 +25,7 @@ Both tracked notebooks were statically verified as notebook JSON with `0` embedd
 
 ## Drive Notebook Classification
 
-The Task 7 inventory is authoritative in [`DRIVE_MIGRATION_MANIFEST.md`](../docs/02_workflow/DRIVE_MIGRATION_MANIFEST.md). Summary:
+The Task 7 inventory is kept privately. Summary:
 
 - Active Drive-hosted notebooks selected: `0`.
 - Deprecated/recovery notebooks archived under `FleetVision/99_ARCHIVE/01_deprecated_notebooks/`: `8` identities.
@@ -41,4 +41,4 @@ No notebook was executed, trained, fine-tuned, or used for inference during clas
 2. Treat Drive notebooks as historical evidence unless a later registry explicitly changes their status.
 3. Do not use historical notebook outputs as current model, dataset, or metric provenance.
 4. Do not access Frozen Test data or results for tuning.
-5. Keep large outputs in governed Drive locations and durable identities in the migration manifest.
+5. Keep large outputs in governed Drive locations and durable identities in the private migration manifest.
