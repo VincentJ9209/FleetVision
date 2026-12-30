@@ -61,17 +61,17 @@ Gate：約 27,660 列、支援 `.jfif`、schema 與測試通過。
 
 **狀態：DONE**
 
-- 舊相對 hyperlink 在 Allison Excel 環境會交由瀏覽器開啟
+- 舊相對 hyperlink 在 Reviewer B Excel 環境會交由瀏覽器開啟
 - Builder 已改為 Excel `HYPERLINK(...)` 公式
 - Targeted／Regression／Full tests 已通過
-- TEMP package 實機驗證、Allison 電腦確認、Excel COM 驗收已完成
+- TEMP package 實機驗證、Reviewer B 電腦確認、Excel COM 驗收已完成
 
 ### 04D — Human Review Execution
 
 **狀態：DONE**
 
 - Vincent：250／250 reviewed
-- Allison：250／250 reviewed
+- Reviewer B：250／250 reviewed
 - 合計：500／500 reviewed；pending：0；validation errors：0
 - 兩份完成版 canonical Workbook 已凍結；正式人工成果未被 Builder 覆蓋
 
