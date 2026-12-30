@@ -27,7 +27,7 @@ Current work is portfolio maintenance only. It does not authorize implementation
 
 The Task 11 independent Cold-Start Acceptance verified that GitHub plus the reorganized Drive root are sufficient for resumption. Historical FleetVision chat is no longer required, and this result does not authorize A3 or change any protected boundary.
 
-Task 12 independently confirmed the six expected active Drive areas and exactly six direct children in the old project root. All six legacy items are classified in `DRIVE_MIGRATION_MANIFEST.md`; none is unclassified. Task 12 performed no Drive move, protected-content access, or deletion.
+Task 12 independently confirmed the six expected active Drive areas and exactly six direct children in the old project root. All six legacy items are classified in the private Drive migration manifest; none is unclassified. Task 12 performed no Drive move, protected-content access, or deletion.
 
 ## Authoritative Assets
 
@@ -36,7 +36,7 @@ Task 12 independently confirmed the six expected active Drive areas and exactly 
 - Task lifecycle and Git gate: `docs/02_workflow/WORKFLOW.md`
 - Chat-independent resumption evidence: `docs/02_workflow/COLD_START_ACCEPTANCE.md`
 - Model/dataset/result provenance: `docs/02_workflow/MODEL_REGISTRY.md`, `DATASET_REGISTRY.md`, and `RESULTS_REGISTRY.md`
-- Large/private artifact structure: `docs/02_workflow/DRIVE_MIGRATION_MANIFEST.md`
+- Large/private artifact structure: private Drive migration manifest, not in this repository
 - Immutable project architecture: `PROJECT_CONTEXT_BRIEF.md` and the applicable decision records
 - Historical evidence: legacy project-management archive after its controlled archival migration
 
