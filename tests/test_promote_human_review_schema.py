@@ -65,7 +65,7 @@ def _source_dataframe() -> pd.DataFrame:
                 human_is_exterior_review="1",
                 human_has_visible_damage_review="1",
                 human_severity_review="moderate",
-                human_reviewer="Allison",
+                human_reviewer="Reviewer B",
                 human_review_notes="rear bumper dent",
             ),
             _row(
@@ -75,7 +75,7 @@ def _source_dataframe() -> pd.DataFrame:
                 human_is_exterior_review="0",
                 human_has_visible_damage_review="unknown",
                 human_severity_review="unknown",
-                human_reviewer="Allison",
+                human_reviewer="Reviewer B",
                 human_review_notes="not a vehicle image",
             ),
         ]
