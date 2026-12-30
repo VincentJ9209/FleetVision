@@ -89,4 +89,4 @@ This acceptance checkpoint does not authorize Phase 05S-A3, advance a technical 
 - Model provenance: [`MODEL_REGISTRY.md`](MODEL_REGISTRY.md)
 - Dataset provenance: [`DATASET_REGISTRY.md`](DATASET_REGISTRY.md)
 - Portfolio claims: [`RESULTS_AND_LIMITATIONS.md`](../01_portfolio/RESULTS_AND_LIMITATIONS.md)
-- Drive structure and migration evidence: [`DRIVE_MIGRATION_MANIFEST.md`](DRIVE_MIGRATION_MANIFEST.md)
+- Drive structure and migration evidence: kept privately, not in this repository
