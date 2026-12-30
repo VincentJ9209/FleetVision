@@ -5,12 +5,12 @@
 | Claim area | Evidence source | Reconciled claim | Boundary |
 |---|---|---|---|
 | Phase 2 software and workflow | [`src/fleetvision/`](../../src/fleetvision/), [`scripts/`](../../scripts/), [`configs/`](../../configs/), and [`tests/`](../../tests/) | Data governance, human-review support, and validation error-analysis contracts are repository-backed. | Software behavior is not model accuracy or deployment evidence. |
-| Primary contribution | [Project Overview](PROJECT_OVERVIEW.md) and Task 6 classifications in the [Drive Migration Manifest](../02_workflow/DRIVE_MIGRATION_MANIFEST.md) | Phase 2 data governance and model evaluation are the primary individual contribution. | Phase 1 capture and Phase 3 dashboard/review remain team/system context, except for repository-backed Phase 2 review components. |
+| Primary contribution | [Project Overview](PROJECT_OVERVIEW.md) and Task 6 classifications in the Drive migration manifest (private) | Phase 2 data governance and model evaluation are the primary individual contribution. | Phase 1 capture and Phase 3 dashboard/review remain team/system context, except for repository-backed Phase 2 review components. |
 | Quantitative model results | [`RESULTS_REGISTRY.md`](../02_workflow/RESULTS_REGISTRY.md) | Only the registered Phase 04.5J historical controlled-baseline rows are published. | No cross-experiment metric stitching and no synthetic `final score`. |
 | Model status | [`MODEL_REGISTRY.md`](../02_workflow/MODEL_REGISTRY.md) | `CURRENT_REFERENCE_MODEL = NONE`; the strongest verified model is historical, and the folder-named selection is PoC-only. | No current, final, production, or deployment-ready model claim. |
 | Dataset identity | [`DATASET_REGISTRY.md`](../02_workflow/DATASET_REGISTRY.md) | `DS-INT-V1` is a protected historical baseline; `DS-RELABEL-V3-WORKING` is `NOT_CANONICAL`. | Folder names and unresolved exports are not provenance. |
 | Technical status | [`PROJECT_STATUS.md`](../02_workflow/PROJECT_STATUS.md) and [`HANDOFF_CURRENT.md`](../02_workflow/HANDOFF_CURRENT.md) | Technical phase is `Phase 05S-A2`; development is `PAUSED`; A3 and Frozen Test access are unauthorized. | Portfolio maintenance does not advance a technical Gate. |
-| Demo and presentation assets | Task 6 in the [Drive Migration Manifest](../02_workflow/DRIVE_MIGRATION_MANIFEST.md) | No evidence-safe active deck, overview, or demo is selected for public use. | Archived/team assets are not upgraded into individual claims. |
+| Demo and presentation assets | Task 6 in the Drive migration manifest (private) | No evidence-safe active deck, overview, or demo is selected for public use. | Archived/team assets are not upgraded into individual claims. |
 
 ## Repository-Backed Software Results
 
