@@ -21,7 +21,7 @@
 - 狀態：Active
 - 決策：CLIP 僅 photo type、threshold 0.75；angle 僅明確規則；不自動推論 damage／severity；不任意重跑
 
-## ADR-004 — Pilot 500 由 Vincent／Allison 各 250 筆
+## ADR-004 — Pilot 500 由 Vincent／Reviewer B 各 250 筆
 
 - 日期：2026-07
 - 狀態：Active
@@ -65,7 +65,7 @@
 - 決策：不再使用裸相對 `cell.hyperlink.target`；`open_image` 使用 Workbook 位置組合 `images\...` 的 portable Excel `HYPERLINK(...)` formula，並保留開啟時強制重算設定
 - Dropdown 相容性：六組 Excel list Data Validation 使用 workbook-scoped named ranges，指向隱藏的 `選項清單`
 - 安全邊界：Builder 不得覆蓋 active／completed canonical Workbook；正式人工成果必須保留
-- 驗證：Targeted 6 passed；Merger regression 6 passed；Exporter regression 10 passed；Full 112 passed, 1 skipped；TEMP Vincent／Allison Package build PASS；Excel COM 驗收 PASS；Allison 實際人工流程完成
+- 驗證：Targeted 6 passed；Merger regression 6 passed；Exporter regression 10 passed；Full 112 passed, 1 skipped；TEMP Vincent／Reviewer B Package build PASS；Excel COM 驗收 PASS；Reviewer B 實際人工流程完成
 
 ## ADR-011 — Formal Pilot 500 Merge Uses Verified Frozen Snapshot
 
